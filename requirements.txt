@@ -4,3 +4,4 @@ scipy
 matplotlib
 jupyter
 nbconvert
+streamlit>=1.32
