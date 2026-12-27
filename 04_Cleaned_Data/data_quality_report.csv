@@ -1,0 +1,9 @@
+Issue,Rows_Before,Rows_Affected,Rows_After,Action
+Exact duplicate rows,340249,1133,339116,Removed exact duplicate records
+Inconsistent city names,339116,102281,339116,Standardised 13 city spellings into 4 cities
+Mixed UTC and IST timestamps,339116,102044,339116,Converted UTC timestamps to IST
+Logical duplicate rows,339116,2569,336547,Removed duplicates using standardised business fields
+Test orders,336547,900,335647,Removed test orders
+Refund order ID suffix mismatch,10005,10005,10005,Removed -R suffix in joining key and reconciled refund amounts
+Separate refund records,335647,10005,335647,Aggregated and mapped refunds to delivered orders
+Delivered order filtering,335647,18666,316981,Excluded cancelled and separate refund rows from order counts

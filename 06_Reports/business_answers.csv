@@ -1,0 +1,13 @@
+Question,Answer,Query_reference
+1,316981,len(orders)
+2,"{'Bengaluru': 32123771.74, 'Mumbai': 29164027.49, 'Gurugram': 17017372.66, 'Hyderabad': 16815852.52}",city_rank
+3,16.890390615106547,100 * len(night) / len(post)
+4,"{'Day': 575.3, 'Night': 475.08}",band.aov
+5,"{'Day': 66.58, 'Night': 80.31}",band.on_time_pct
+6,"{'Day': 97.17, 'Night': -21.52}",band.margin_per_order
+7,Hyderabad: -52.14,worst
+8,85.71587867975022,repeat_rate
+9,"{'Day': 1.81, 'Night': 2.72}",band.refund_pct
+10,3702,audit duplicate rows
+11,102224,raw.created_at.str.endswith('Z').sum()
+12,"{'control': 0.65013, 'free_delivery': 0.74671}; lift 14.85%",groups.frequency; lift
